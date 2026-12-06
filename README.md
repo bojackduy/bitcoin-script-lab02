@@ -1,9 +1,10 @@
 # Lab 02 — Bitcoin Script
 
-Thực hành tạo và chi tiêu UTXO bằng **P2PKH** và **P2SH multisig 2-of-2**.
+Thực hành P2PKH, multisig P2SH 2-of-2, cùng phụ lục regtest HTLC.
 
-- [Hướng dẫn cài đặt và chạy](Code/README.md)
-- [Báo cáo bản nháp](Report.pdf) · [Bản Markdown](Report.md)
-- [Kết quả xác nhận trên Bitcoin Core regtest](Code/logs/regtest.md)
+- [Hướng dẫn chạy và giải thích code](Code/README.md)
+- [Báo cáo PDF](Report.pdf) · [bản Markdown](Report.md)
+- [Phụ lục HTLC](Code/HTLC.md)
+- [Kết quả kiểm tra regtest](Code/logs/)
 
-Hai luồng chi tiêu đã được xác nhận trên regtest cục bộ. Chưa có giao dịch xác nhận trên Testnet4 công khai.
+Task 1 và Task 2 đã được xác nhận trên Bitcoin Core 29.0 regtest. Phụ lục HTLC cũng đã xác nhận hai nhánh nhận/hoàn trên regtest. Chưa có giao dịch công khai nào trên Testnet4.

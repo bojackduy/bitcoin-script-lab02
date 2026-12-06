@@ -4,7 +4,6 @@ subtitle: "Blockchain và ứng dụng — P2PKH và multisig 2-of-2"
 ---
 
 **Mã nhóm:** [Điền mã nhóm]
-
 **Thành viên:** [Họ tên, MSSV và phần việc thực tế của từng thành viên]
 
 # 1. Mục tiêu và cách tái hiện
@@ -77,6 +76,8 @@ Kiểm thử cục bộ dùng `VerifyScript` và bảng trace minh họa. Kết 
 | Task 2: P2SH về P2PKH | 99.008 sat | 608 sat |
 
 Mã giao dịch regtest được lưu trong `Code/logs/regtest.md`. **Testnet4 công khai:** tại thời điểm kiểm tra, faucet còn yêu cầu người dùng xác thực và địa chỉ chưa nhận được UTXO. Do đó bảng trên là bằng chứng regtest; chưa có mã giao dịch Testnet4 để đối chiếu trên explorer.
+
+**Phụ lục HTLC (mở rộng, không có trong task của PDF):** `Code/demo_htlc_regtest.py` dùng Bitcoin Core regtest kiểm tra nhánh Bob nhận bằng bí mật và chữ ký, cùng nhánh Alice hoàn sau chiều cao khóa. Node từ chối bí mật sai, sai người ký và hoàn trước hạn. Hai nhánh chạy trên hai khoản độc lập vì một UTXO chỉ tiêu được một lần. Lần kiểm thử mới nhất xác nhận cả hai giao dịch: claim `51c9d3d3cba32d4f7c7c731bf12ed807070d241382b2f7cf52657e834a9a3739`; refund `cb2ba357c8451b05f0c2b12db431031cd7a20b82f09b06127ca1d8de9065b7d`. Các mã này chỉ thuộc regtest cục bộ. Xem hướng dẫn và giới hạn trong `Code/HTLC.md`.
 
 # 6. Phân tích, khó khăn và bài học
 

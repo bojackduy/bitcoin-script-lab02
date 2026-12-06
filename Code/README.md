@@ -20,9 +20,14 @@ testnet4 qua API công khai của [mempool.space](https://mempool.space/testnet4
 | `task2_create_multisig.py` | Task 2: tạo redeem script 2-of-2 và địa chỉ P2SH |
 | `task2_spend_multisig.py` | Task 2: tiêu coin từ địa chỉ multisig bằng 2 chữ ký (mặc định trả về địa chỉ P2PKH) |
 | `demo_attacks.py` | Thử 10 cách tiêu tiền sai (thiếu chữ ký, sai khóa, sửa giao dịch...) và kiểm tra rằng tất cả bị từ chối |
+| `demo_htlc_regtest.py` | Phụ lục: tạo HTLC và thử nhánh nhận/hoàn trên Bitcoin Core regtest |
 | `keys/` | Khóa testnet của nhóm (`p2pkh.json`, `multisig.json`) |
 | `logs/transactions.md` | Nhật ký các giao dịch đã broadcast |
 | `logs/regtest.md` | Kết quả kiểm tra hai luồng trên Bitcoin Core cục bộ |
+| `logs/htlc-regtest.md` | Kết quả kiểm tra hai nhánh HTLC trên Bitcoin Core cục bộ |
+| `logs/htlc-regtest.md` | Kết quả kiểm tra hai nhánh HTLC trên Bitcoin Core cục bộ |
+
+**Phụ lục ngoài PDF Moodle:** [demo HTLC Bitcoin trên regtest](HTLC.md), dựa trên phần timelock nhóm trao đổi.
 
 ## Cài đặt
 
